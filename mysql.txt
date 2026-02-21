@@ -1,0 +1,79 @@
+create table fine_type
+(sno integer not null,
+Finename varchar(45) not null,
+Amount varchar(30) not null);
+
+insert into fine_type
+values(1,"Lift","Rs.200");
+
+insert into fine_type
+values(2,"Library","Rs.10/day");
+
+insert into fine_type
+values(3,"Attendence","Rs.2000/sem");
+
+insert into fine_type
+values(4,"Exam","Rs.600");
+
+insert into fine_type
+values(5,"Destroying College Property","Rs.1000");
+
+insert into fine_type
+values(6,"Misplace ID","Rs.250");
+
+insert into fine_type
+values(7,"Suspension","Rs.1500");
+
+select * from fine_type;
+
+create table lift(
+stud_id int(12) NOT NULL,
+Name char(45) NOT NULL,
+Course char(10) Not NULL,
+Amount int(20) DEFAULT '200');
+
+create table library(
+stud_id int(12) NOT NULL,
+Name char(45) NOT NULL,
+Course char(10) Not NULL,
+Amount varchar(100) DEFAULT '10/per day');
+
+create table attendance(
+stud_id int(12) NOT NULL,
+Name char(45) NOT NULL,
+Course char(10) Not NULL,
+Amount varchar(100) DEFAULT '2000/per sem');
+
+create table misplace_id(
+stud_id int(12) NOT NULL,
+Name char(45) NOT NULL,
+Course char(10) Not NULL,
+Amount varchar(100) DEFAULT '250');
+
+create table exam(
+stud_id int(12) NOT NULL,
+Name char(45) NOT NULL,
+Course char(10) Not NULL,
+Amount varchar(100) DEFAULT '600');
+
+create table destroying_fine(
+stud_id int(12) NOT NULL,
+Name char(45) NOT NULL,
+Course char(10) Not NULL,
+Amount varchar(100) DEFAULT '1000');
+
+create table suspension(
+stud_id int(12) NOT NULL,
+Name char(45) NOT NULL,
+Course char(10) Not NULL,
+Amount varchar(100) DEFAULT '1500');
+
+create table fines
+(lift integer,
+library integer,
+attendance integer,
+exam integer,
+property_destruction integer,
+misplace_id integer,
+suspension integer);
+
